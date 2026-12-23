@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://affiliate-tools-hub.vercel.app/sitemap.xml
