@@ -1,1 +1,1 @@
-{"cleanUrls":true,"rewrites":[{"source":"/(.*)","destination":"/index.html"}]}
+{"rewrites":[{"source":"/gohighlevel","destination":"/"},{"source":"/systeme-io","destination":"/"},{"source":"/gohighlevel-vs-systeme-io","destination":"/"},{"source":"/free-checklist","destination":"/"},{"source":"/blog","destination":"/"},{"source":"/blog/:slug","destination":"/"},{"source":"/about","destination":"/"},{"source":"/privacy","destination":"/"},{"source":"/contact","destination":"/"}]}
